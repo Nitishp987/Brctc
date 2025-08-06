@@ -1,0 +1,201 @@
+/* General Reset */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Arial', sans-serif;
+    background-color: #f5f5f5;
+    color: #333; /* General text color */
+    line-height: 1.5;
+}
+
+.main {
+    padding: 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* Header Styling */
+.head {
+    text-align: center;
+    background: linear-gradient(90deg, #4CAF50, #2E7D32);
+    color: #fff;
+    padding: 20px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.head h1 {
+    margin: 0;
+    font-size: 2.8rem;
+}
+
+/* Navigation Menu */
+.navigation {
+    background-color: #333;
+    padding: 10px 0;
+    border-radius: 5px;
+    margin-bottom: 20px;
+}
+
+.navigation ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.navigation ul li {
+    margin: 5px 15px;
+}
+
+.navigation ul li a {
+    text-decoration: none;
+    color: #f5f5f5;
+    font-size: 16px;
+    padding: 10px 15px;
+    border-radius: 5px;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+.navigation ul li a:hover,
+.navigation ul li a#onlink {
+    background-color: #4CAF50;
+    color: #fff;
+}
+
+/* Form Styling */
+form {
+    background: #fff;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    padding: 20px;
+    max-width: 600px;
+    margin: 20px auto;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+form input[type="text"],
+form input[type="email"],
+form input[type="name"] {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    font-size: 14px;
+    color: #222; /* Darker text for input fields */
+    box-sizing: border-box;
+    font-weight: 600; /* Slightly bolder text */
+}
+
+form input[type="radio"] {
+    margin-right: 10px;
+}
+
+form input::placeholder {
+    color: #555; /* Darker placeholder text */
+    font-style: italic;
+}
+
+form i {
+    font-size: 16px;
+    color: #333; /* Darker text for labels */
+}
+
+/* Button Styling */
+button {
+    background-color: #4CAF50;
+    color: #fff;
+    border: none;
+    padding: 10px 20px;
+    font-size: 16px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+button:hover {
+    background-color: #388E3C;
+}
+
+.open-button {
+    display: inline-block;
+    margin-top: 10px;
+}
+
+/* Popup Styling */
+.form-popup {
+    display: none;
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background: #fff;
+    border: 1px solid #ddd;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0px 6px 12px rgba(0, 0, 0, 0.2);
+    z-index: 1000;
+    width: 350px;
+}
+
+.popup h1,
+.popup h2 {
+    margin: 0 0 10px;
+    text-align: center;
+    color: #222; /* Darker text for popup */
+    font-weight: bold;
+}
+
+.popup .hide {
+    display: block;
+    background-color: #E53935;
+    color: #fff;
+    padding: 10px;
+    font-size: 14px;
+    border-radius: 5px;
+    margin-top: 15px;
+}
+
+.popup .hide:hover {
+    background-color: #C62828;
+}
+
+/* Footer Email Styling */
+h1[style="font-family: calibiri"] {
+    text-align: center;
+    font-size: 1.2rem;
+    color: #333;
+    margin-top: 30px;
+}
+
+h1[style="font-family: calibiri"] mark {
+    background-color: #4CAF50;
+    color: #fff;
+    padding: 3px 5px;
+    border-radius: 5px;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .navigation ul {
+        flex-direction: column;
+    }
+
+    .navigation ul li {
+        margin: 10px 0;
+    }
+
+    form {
+        width: 90%;
+        margin: 10px auto;
+    }
+
+    .form-popup {
+        width: 90%;
+        bottom: 10px;
+        right: 5%;
+    }
+}
